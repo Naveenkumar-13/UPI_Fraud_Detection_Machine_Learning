@@ -1,0 +1,121 @@
+Project Name:
+UPI-Based Fraud Detection System Using Machine Learning
+
+Objective:
+The main aim of this project is to detect whether a UPI transaction is Fraudulent or Genuine based on transaction details.
+
+Problem Statement:
+Nowadays online transactions through apps like Google Pay, PhonePe, and Paytm are increasing rapidly. Fraudulent transactions are also increasing.
+This system helps identify suspicious transactions in real time.
+
+Technologies Used:
+
+Python
+Flask
+HTML
+CSS
+Pandas
+NumPy
+Scikit-learn
+XGBoost
+Joblib
+
+Modules in Project:
+
+Dataset Collection Module
+Collected transaction dataset in CSV format.
+
+Dataset fields:
+
+UPI ID
+Transaction ID
+Date
+Payment Gateway
+Amount
+Transaction State
+Transaction Type
+Transaction Category
+Fraud Risk
+Data Preprocessing Module
+Performed:
+Missing value handling
+Date conversion
+Feature extraction from Date:
+day
+month
+hour
+Encoding text columns using LabelEncoder
+Model Training Module
+Used XGBoost Classifier because:
+High accuracy
+Works well with structured/tabular data
+Handles fraud detection efficiently
+
+Training process:
+
+Split dataset into train/test
+Train model
+Evaluate accuracy
+Save model using Joblib
+Prediction Module
+User enters transaction details in web form.
+The system:
+Converts inputs
+Encodes categorical values
+Sends to trained model
+Predicts Fraud/Genuine
+Web Application Module
+Built using Flask.
+
+Routes:
+
+/ → Home page
+/predict → Predict transaction result
+Frontend Module
+HTML form with fields:
+UPI ID
+Transaction ID
+Gateway
+Amount
+State
+Type
+Category
+Date & Time
+
+Algorithm Used:
+XGBoost
+
+Why XGBoost?
+
+Faster
+Better accuracy
+Handles imbalanced data better than Random Forest
+
+Project Flow:
+
+User Input
+↓
+Flask receives data
+↓
+Preprocessing & Encoding
+↓
+Model Prediction
+↓
+Show Fraud/Genuine Result
+
+Advantages:
+
+Real-time prediction
+Easy to use UI
+Fast processing
+Can help reduce fraud losses
+
+Future Enhancements:
+
+Add database integration
+Add user login/authentication
+Use Deep Learning models like CNN/LSTM
+Deploy on cloud
+
+Interview Explanation (Short):
+“I developed a UPI-Based Fraud Detection System using Python, Flask, and XGBoost. The system takes transaction details from the user, preprocesses the data, and predicts whether the transaction is fraudulent or genuine based on patterns learned from historical transaction data.”
